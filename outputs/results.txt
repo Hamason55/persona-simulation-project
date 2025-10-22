@@ -1,0 +1,1203 @@
+code
+JSON
+download
+content_copy
+expand_less
+{
+  "persona_id": "P001",
+  "evaluation": {
+    "interest_score": 4,
+    "spec_score": 5,
+    "visual_score": 6,
+    "intention": "機会があれば打ちたい",
+    "positive_comment": "海物語シリーズは有名だし、誰でも楽しめるっていう安心感は良いですね。デザインもシンプルで分かりやすそう。",
+    "negative_comment": "特にこのコンテンツが大好き！っていうわけじゃないので、積極的に打ちたいとまでは思わないかな。大当たり確率が1/319.7だと、20000円の予算内じゃ当たらないで終わっちゃうことも多そうだし、ちょっと不安です。"
+  }
+}
+``````json
+{
+  "persona_id": "P002",
+  "evaluation": {
+    "interest_score": 3,
+    "spec_score": 4,
+    "visual_score": 5,
+    "intention": "あまり打ちたくない",
+    "positive_comment": "王道のスペックだから、パチンコに詳しくなくても安心して遊べそうなところはいいですね。たまに打つくらいならいいのかも。",
+    "negative_comment": "好きなアニメとかの台じゃないと、やっぱり演出を楽しめなくて…。それに、予算15000円でこの大当たり確率は正直厳しいです。すぐに遊べなくなりそう。"
+  }
+}
+``````json
+{
+  "persona_id": "P003",
+  "evaluation": {
+    "interest_score": 5,
+    "spec_score": 6,
+    "visual_score": 5,
+    "intention": "機会があれば打ちたい",
+    "positive_comment": "海は有名シリーズだし、スペックも安定してそうだから、大きく負けることはないかもっていう安心感はあるよね。ビッグバイブっていう新しい演出はちょっと気になる。",
+    "negative_comment": "でも、やっぱり好きな作品の台を打ちたいのが一番だから、わざわざこれを選ぶことはないかな。演出もシンプルそうだし、ちょっと退屈しちゃうかも。"
+  }
+}
+``````json
+{
+  "persona_id": "P004",
+  "evaluation": {
+    "interest_score": 4,
+    "spec_score": 5,
+    "visual_score": 4,
+    "intention": "あまり打ちたくない",
+    "positive_comment": "国民的シリーズっていうのは知ってるし、スペックもミドルタイプで遊びやすそうではある。たまにはこういうシンプルな台もいいのかな。",
+    "negative_comment": "コンテンツに思い入れがないと、なかなか食指が動かないんですよね。仕事で疲れた後の息抜きだから、どうせなら大好きなキャラに会いたい。確率的にも予算内で当たるかちょっと心配。"
+  }
+}
+``````json
+{
+  "persona_id": "P005",
+  "evaluation": {
+    "interest_score": 4,
+    "spec_score": 5,
+    "visual_score": 5,
+    "intention": "機会があれば打ちたい",
+    "positive_comment": "海物語って有名だし、誰でも知ってる安心感は魅力だよね。スペックも標準的で、たまに遊ぶならちょうどいいのかも。",
+    "negative_comment": "でも、やっぱり好きなアニメや漫画の台の方が演出にワクワクしちゃう。1/319.7は私の予算だとちょっと重いかな。RUSHに入っても75%継続って、すぐ終わっちゃいそうなイメージ。"
+  }
+}
+``````json
+{
+  "persona_id": "P006",
+  "evaluation": {
+    "interest_score": 5,
+    "spec_score": 6,
+    "visual_score": 5,
+    "intention": "機会があれば打ちたい",
+    "positive_comment": "海は昔からあるし、安心感は抜群だよね。スペックも遊びやすいミドルだし、予算内で当たりを引ければそこそこ楽しめそう。",
+    "negative_comment": "ただ、やっぱり好きなコンテンツじゃないとモチベーションが上がらないかな。演出もずっと見てると飽きちゃいそうな気がする。"
+  }
+}
+``````json
+{
+  "persona_id": "P007",
+  "evaluation": {
+    "interest_score": 4,
+    "spec_score": 5,
+    "visual_score": 5,
+    "intention": "あまり打ちたくない",
+    "positive_comment": "王道スペックで安心感があるのはいいね。新しいビッグバイブっていうのも、どんな感じかちょっとだけ興味あるかな。",
+    "negative_comment": "コンテンツ自体にそんなに惹かれないから、積極的にこれを選んで打つことはなさそう。同じくらいのスペックなら、好きなアニメの台を探しちゃう。"
+  }
+}
+``````json
+{
+  "persona_id": "P008",
+  "evaluation": {
+    "interest_score": 5,
+    "spec_score": 6,
+    "visual_score": 6,
+    "intention": "機会があれば打ちたい",
+    "positive_comment": "海シリーズは有名だから安心感があるし、スペックも安定してそう。予算的にも、一度当たればそこそこ遊べそうかなって思う。",
+    "negative_comment": "やっぱり好きなキャラとかストーリーがある台のほうが、演出を純粋に楽しめるから、優先順位は低いかも。シンプルな演出はちょっと物足りなく感じちゃう時がある。"
+  }
+}
+``````json
+{
+  "persona_id": "P009",
+  "evaluation": {
+    "interest_score": 4,
+    "spec_score": 5,
+    "visual_score": 4,
+    "intention": "あまり打ちたくない",
+    "positive_comment": "安定の海シリーズっていうのは分かる。スペックもミドルで、分かりやすいのが良いところだよね。",
+    "negative_comment": "でも、私にとってはコンテンツへの愛が一番だから…。特に好きなキャラがいるわけでもないし、進んで打とうとは思わないかな。演出も単調に感じちゃいそう。"
+  }
+}
+``````json
+{
+  "persona_id": "P010",
+  "evaluation": {
+    "interest_score": 5,
+    "spec_score": 6,
+    "visual_score": 5,
+    "intention": "機会があれば打ちたい",
+    "positive_comment": "知ってるシリーズだし、スペックも王道だから安心して打てそう。たまにはこういうシンプルな台でのんびりするのもいいかもしれない。",
+    "negative_comment": "やっぱり好きなアニメとかの台と比べちゃうと、どうしても打ちたい！とまでは思えないかな。大当たり確率も、私の予算だとちょっとドキドキしちゃう。"
+  }
+}
+``````json
+{
+  "persona_id": "P011",
+  "evaluation": {
+    "interest_score": 3,
+    "spec_score": 3,
+    "visual_score": 4,
+    "intention": "あまり打ちたくない",
+    "positive_comment": "有名だし、おじいちゃんとかも打ってるイメージ。誰でも遊べるっていうのは良いところなのかな。",
+    "negative_comment": "予算16000円で大当たり1/319は、当たる前に絶対お金なくなっちゃうよ…。それに、好きなコンテンツじゃないと演出も楽しめないから、ちょっと私には合わないかな。"
+  }
+}
+``````json
+{
+  "persona_id": "P012",
+  "evaluation": {
+    "interest_score": 5,
+    "spec_score": 6,
+    "visual_score": 6,
+    "intention": "機会があれば打ちたい",
+    "positive_comment": "海はデザインもシンプルで分かりやすいし、安定感があるよね。スペックもそんなに荒くないから、予算内で遊ぶにはいいのかも。",
+    "negative_comment": "でも、やっぱり好きなアニメの台とかの方がテンションは上がるかな。特にこの台じゃなきゃ！っていう強い動機はないかも。"
+  }
+}
+``````json
+{
+  "persona_id": "P013",
+  "evaluation": {
+    "interest_score": 3,
+    "spec_score": 2,
+    "visual_score": 4,
+    "intention": "あまり打ちたくない",
+    "positive_comment": "海物語は有名だから、話のタネに一度くらいは…とは思うけど。シンプルなのは分かりやすくていいのかも。",
+    "negative_comment": "予算16000円じゃ、このスペックは厳しすぎるよ。1/320なんて、当たるイメージが全然湧かない。好きなアニメの台ならまだ頑張れるけど…。"
+  }
+}
+``````json
+{
+  "persona_id": "P014",
+  "evaluation": {
+    "interest_score": 4,
+    "spec_score": 4,
+    "visual_score": 5,
+    "intention": "あまり打ちたくない",
+    "positive_comment": "昔からあるシリーズだから、安心感はあるよね。子どもたちを預けて、ちょっとだけ息抜きに打つなら、こういう分かりやすい台がいいのかな。",
+    "negative_comment": "でも、やっぱり好きなキャラがいる台の方が楽しいから、積極的に選ぶことはないかな。予算も限られてるし、1/320はちょっと重い。"
+  }
+}
+``````json
+{
+  "persona_id": "P015",
+  "evaluation": {
+    "interest_score": 5,
+    "spec_score": 6,
+    "visual_score": 5,
+    "intention": "機会があれば打ちたい",
+    "positive_comment": "海シリーズの安定感はやっぱり魅力。スペックも尖ってないから、予算内で当たりを引ければちゃんと楽しめそう。",
+    "negative_comment": "ただ、コンテンツ自体に強い思い入れがないから、優先度は低いかな。もっと好きなアニメの台があったら、そっちを打っちゃうと思う。"
+  }
+}
+``````json
+{
+  "persona_id": "P016",
+  "evaluation": {
+    "interest_score": 4,
+    "spec_score": 5,
+    "visual_score": 5,
+    "intention": "あまり打ちたくない",
+    "positive_comment": "王道の海シリーズだから、ハズレはないだろうなっていう安心感はある。スペックも標準的だし、遊びやすいとは思う。",
+    "negative_comment": "でも、やっぱり好きなコンテンツの台を打ちたいっていうのが一番。わざわざこれを選ぶ理由があまり見つからないかな。演出もちょっとシンプルすぎるかも。"
+  }
+}
+``````json
+{
+  "persona_id": "P017",
+  "evaluation": {
+    "interest_score": 3,
+    "spec_score": 3,
+    "visual_score": 4,
+    "intention": "あまり打ちたくない",
+    "positive_comment": "誰でも安心して楽しめるっていうのは良いと思う。たまにはこういうシンプルな台もいいのかな。",
+    "negative_comment": "予算15000円でこの大当たり確率は、ちょっと無謀かなって思っちゃう。好きなアニメの台だったら、もう少し甘いスペックの台を選ぶと思う。"
+  }
+}
+``````json
+{
+  "persona_id": "P018",
+  "evaluation": {
+    "interest_score": 5,
+    "spec_score": 6,
+    "visual_score": 5,
+    "intention": "機会があれば打ちたい",
+    "positive_comment": "海は有名だし、スペックも安定してそうだから安心して打てるかな。新しい演出のビッグバイブは少し気になる。",
+    "negative_comment": "特に好きなコンテンツというわけではないので、他の好きな台が空いてなかったら打つ、くらいの感じかな。大当たり確率も、私の予算だとちょっとドキドキする。"
+  }
+}
+``````json
+{
+  "persona_id": "P019",
+  "evaluation": {
+    "interest_score": 4,
+    "spec_score": 4,
+    "visual_score": 5,
+    "intention": "あまり打ちたくない",
+    "positive_comment": "海は知ってるシリーズだから、そういう意味での安心感はある。スペックもすごく辛いわけではなさそうだし。",
+    "negative_comment": "でもやっぱり、好きなアニメの台を打ちたいのが本音。1/320って、予算19000円だと当たりを引けずに終わる可能性も高そうで、ちょっと怖い。"
+  }
+}
+``````json
+{
+  "persona_id": "P020",
+  "evaluation": {
+    "interest_score": 3,
+    "spec_score": 3,
+    "visual_score": 4,
+    "intention": "あまり打ちたくない",
+    "positive_comment": "昔からある有名なシリーズだから、安心感はあるのかも。演出がシンプルなのは、分かりやすくて良いかもしれない。",
+    "negative_comment": "予算16000円でミドルスペックは、ちょっと厳しいかな…。好きなコンテンツでもないし、わざわざリスクを取ってまで打とうとは思わないかも。"
+  }
+}
+``````json
+{
+  "persona_id": "P021",
+  "evaluation": {
+    "interest_score": 5,
+    "spec_score": 6,
+    "visual_score": 5,
+    "intention": "機会があれば打ちたい",
+    "positive_comment": "海は安定してるイメージ。スペックも予算内で戦えそうだし、新しいビッグバイブ演出はちょっと体験してみたいかも。",
+    "negative_comment": "ただ、コンテンツへの愛が最優先だから、他に打ちたい台があったらそっちに行っちゃうかな。デザインもちょっと古く感じちゃうかも。"
+  }
+}
+``````json
+{
+  "persona_id": "P022",
+  "evaluation": {
+    "interest_score": 4,
+    "spec_score": 4,
+    "visual_score": 5,
+    "intention": "あまり打ちたくない",
+    "positive_comment": "王道スペックで安心感があるのはいいね。パチンコに疲れた時に、ぼーっと打つにはいいのかもしれない。",
+    "negative_comment": "僕の予算だと1/320はちょっと厳しいかな。どうせ打つなら好きなアニメの台で一喜一憂したいから、あんまり興味は湧かないです。"
+  }
+}
+``````json
+{
+  "persona_id": "P023",
+  "evaluation": {
+    "interest_score": 3,
+    "spec_score": 3,
+    "visual_score": 4,
+    "intention": "あまり打ちたくない",
+    "positive_comment": "誰でも知ってるシリーズっていうのはすごいと思う。スペックも尖ってなくて、分かりやすい。",
+    "negative_comment": "予算17000円だと、この大当たり確率は当たる前に尽きちゃう可能性が高い。好きなコンテンツでもないし、わざわざ打つ理由が見当たらないかな。"
+  }
+}
+``````json
+{
+  "persona_id": "P024",
+  "evaluation": {
+    "interest_score": 5,
+    "spec_score": 6,
+    "visual_score": 5,
+    "intention": "機会があれば打ちたい",
+    "positive_comment": "海は有名だし、スペックも安定してそうだから、たまに打つ分には良いかも。新しい演出もちょっと気になる。",
+    "negative_comment": "でもやっぱり、好きなアパレルブランドとのコラボ台とか、そういうのが出たらそっちを優先しちゃう。コンテンツに惹かれるものがないと、なかなか…ね。"
+  }
+}
+``````json
+{
+  "persona_id": "P025",
+  "evaluation": {
+    "interest_score": 5,
+    "spec_score": 6,
+    "visual_score": 6,
+    "intention": "機会があれば打ちたい",
+    "positive_comment": "定番のシリーズだから、何も考えずに安心して打てそう。予算もそれなりにあるから、スペック的にも一度は当ててみたいかな。",
+    "negative_comment": "コンテンツに特別好きなキャラがいるわけじゃないから、あくまで他に打ちたい台がない時の選択肢かな。シンプルな演出は、ちょっと物足りないかも。"
+  }
+}
+``````json
+{
+  "persona_id": "P026",
+  "evaluation": {
+    "interest_score": 4,
+    "spec_score": 5,
+    "visual_score": 3,
+    "intention": "あまり打ちたくない",
+    "positive_comment": "スペックは安定してるよね。大勝ちも大負けもなさそうで、ある意味バランスは取れてるのかも。",
+    "negative_comment": "週末スカッとしたいのに、このスペックと演出じゃ物足りないかな。RUSH継続率75%だと、すぐに終わって逆にストレス溜まりそう。もっと一撃の夢がある台がいい。"
+  }
+}
+``````json
+{
+  "persona_id": "P027",
+  "evaluation": {
+    "interest_score": 5,
+    "spec_score": 6,
+    "visual_score": 4,
+    "intention": "機会があれば打ちたい",
+    "positive_comment": "王道のスペックだから、安心して打てるのはいい。ビッグバイブっていう新しい演出は、ちょっと体感してみたいかな。",
+    "negative_comment": "でも、スカッとするかって言われると微妙。演出がシンプルそうだから、通常時が退屈かもしれない。継続率ももう一声欲しいところ。"
+  }
+}``````json
+{
+  "persona_id": "P028",
+  "evaluation": {
+    "interest_score": 4,
+    "spec_score": 5,
+    "visual_score": 4,
+    "intention": "あまり打ちたくない",
+    "positive_comment": "安定感のあるスペックだとは思う。たまにはこういうのでのんびり打つのも悪くないかもしれない。",
+    "negative_comment": "でも、週末にストレス発散したい私には、ちょっと刺激が足りないかな。演出もシンプルだと眠くなっちゃう。もっと派手で、連チャンが期待できる台がいい。"
+  }
+}
+``````json
+{
+  "persona_id": "P029",
+  "evaluation": {
+    "interest_score": 5,
+    "spec_score": 5,
+    "visual_score": 4,
+    "intention": "機会があれば打ちたい",
+    "positive_comment": "スペックのバランスは悪くないと思う。RUSH突入率60%で継続75%なら、現実的に楽しめる範囲かな。",
+    "negative_comment": "ただ、俺が求める「スカッと感」は薄そう。出玉性能も今の台と比べると、そこまで高くないだろうし、演出もシンプルすぎるのはちょっと退屈しちゃうかな。"
+  }
+}
+``````json
+{
+  "persona_id": "P030",
+  "evaluation": {
+    "interest_score": 3,
+    "spec_score": 4,
+    "visual_score": 3,
+    "intention": "あまり打ちたくない",
+    "positive_comment": "安定したスペックだから、安心して遊べるっていうのは分かる。予算に余裕があるから、試しに打ってみるのはアリかもしれないけど…。",
+    "negative_comment": "継続率75%じゃ物足りない！どうせなら80%超えの台で、ガンガン連チャンさせてスカッとしたい。演出もシンプルじゃなくて、もっと作り込まれた台が好き。"
+  }
+}
+``````json
+{
+  "persona_id": "P031",
+  "evaluation": {
+    "interest_score": 5,
+    "spec_score": 6,
+    "visual_score": 5,
+    "intention": "機会があれば打ちたい",
+    "positive_comment": "スペックが安定してるから、安心して打てるのは良い点だね。ビッグバイブっていう新しい試みも気になる。",
+    "negative_comment": "でも、正直なところ、週末にスカッとするにはちょっとパンチが弱いかな。演出もシンプルだと、通常時が暇になりそう。もっとドキドキできる台がいい。"
+  }
+}
+``````json
+{
+  "persona_id": "P032",
+  "evaluation": {
+    "interest_score": 4,
+    "spec_score": 5,
+    "visual_score": 3,
+    "intention": "あまり打ちたくない",
+    "positive_comment": "まあ、王道のスペックだよね。大きく勝つのは難しいかもしれないけど、その分、大負けもしにくいのかも。",
+    "negative_comment": "だけど、俺が求めてるのは安定じゃなくて爽快感。継続率75%じゃ、連チャンしてもすぐ終わってしまいそう。演出もシンプルだと飽きちゃうんだよな。"
+  }
+}
+``````json
+{
+  "persona_id": "P033",
+  "evaluation": {
+    "interest_score": 4,
+    "spec_score": 4,
+    "visual_score": 3,
+    "intention": "あまり打ちたくない",
+    "positive_comment": "スペックのバランスは悪くないのかもしれない。安定志向の人にはいいんだろうね。",
+    "negative_comment": "でも、週末にスカッとしたい若者には、ちょっと物足りないスペックと演出かな。もっと出玉性能が高くて、派手な台じゃないとテンション上がらない。"
+  }
+}
+``````json
+{
+  "persona_id": "P034",
+  "evaluation": {
+    "interest_score": 5,
+    "spec_score": 6,
+    "visual_score": 4,
+    "intention": "機会があれば打ちたい",
+    "positive_comment": "スペックは安定してて、遊びやすそう。たまにはこういう台でまったり楽しむのも悪くないかな。",
+    "negative_comment": "ただ、仕事のストレスを発散したい！って時には、ちょっと刺激が足りないかも。継続率も、もう少し高ければ嬉しいんだけどな。"
+  }
+}
+``````json
+{
+  "persona_id": "P035",
+  "evaluation": {
+    "interest_score": 3,
+    "spec_score": 4,
+    "visual_score": 3,
+    "intention": "あまり打ちたくない",
+    "positive_comment": "安定スペックっていうのは分かる。予算に余裕があるから、ちょっと触ってみるくらいはいいかも。",
+    "negative_comment": "でも、このスペックでスカッとはしないでしょ。継続率75%じゃ物足りないし、演出もシンプルだと退屈。もっとイケイケ感のある台が好き。"
+  }
+}
+``````json
+{
+  "persona_id": "P036",
+  "evaluation": {
+    "interest_score": 4,
+    "spec_score": 5,
+    "visual_score": 4,
+    "intention": "あまり打ちたくない",
+    "positive_comment": "王道スペックで安心感があるのはいいところ。たまにはこういうシンプルな台も悪くないかな。",
+    "negative_comment": "でも、週末にスカッとしたい！っていう目的には合わないかも。演出がシンプルだと飽きそうだし、継続率ももう少し高くないと爽快感がない。"
+  }
+}
+``````json
+{
+  "persona_id": "P037",
+  "evaluation": {
+    "interest_score": 4,
+    "spec_score": 5,
+    "visual_score": 3,
+    "intention": "あまり打ちたくない",
+    "positive_comment": "バランスの取れたスペックだとは思う。デザイナーとして、シンプルなデザインの良さも分かるけど…。",
+    "negative_comment": "プライベートで打つなら、もっと刺激的な台がいい。継続率75%じゃ、連チャンしてもすぐ終わりそうだし、スカッとできない。もっと爆発力のある台で遊びたい。"
+  }
+}
+``````json
+{
+  "persona_id": "P038",
+  "evaluation": {
+    "interest_score": 4,
+    "spec_score": 5,
+    "visual_score": 4,
+    "intention": "あまり打ちたくない",
+    "positive_comment": "スペックは悪くない。RUSH突入率60%で継続75%なら、安定して遊べそうではある。",
+    "negative_comment": "だが、俺が求めているのは週末の爽快感。このスペックとシンプルな演出では、物足りなさを感じるだろうな。もっと一撃の破壊力がある台が打ちたい。"
+  }
+}
+``````json
+{
+  "persona_id": "P039",
+  "evaluation": {
+    "interest_score": 3,
+    "spec_score": 4,
+    "visual_score": 3,
+    "intention": "あまり打ちたくない",
+    "positive_comment": "安定してるスペックだとは思う。安心して遊びたい人にはいいのかもね。",
+    "negative_comment": "でも、私には合わないかな。週末くらい、派手な演出と爆発力のある台でスカッとしたい。継続率75%はちょっと物足りない。"
+  }
+}
+``````json
+{
+  "persona_id": "P040",
+  "evaluation": {
+    "interest_score": 5,
+    "spec_score": 6,
+    "visual_score": 4,
+    "intention": "機会があれば打ちたい",
+    "positive_comment": "スペックのバランスはいいと思う。突入率60%で継続率75%なら、現実的に楽しめるライン。ビッグバイブも気になる。",
+    "negative_comment": "ただ、スカッとするかと言われると疑問。SEの仕事柄、ロジカルに安定を求めてしまいがちだけど、遊びではもっと刺激が欲しい。演出もシンプルすぎると飽きそう。"
+  }
+}
+``````json
+{
+  "persona_id": "P041",
+  "evaluation": {
+    "interest_score": 5,
+    "spec_score": 5,
+    "visual_score": 5,
+    "intention": "機会があれば打ちたい",
+    "positive_comment": "バランスのいいスペックだね。伝統的なデザインに新しい要素を加えるっていうコンセプトは嫌いじゃない。",
+    "negative_comment": "でも、週末にスカッとしたいって考えると、ちょっとインパクト不足かな。継続率も出玉も、もっと派手な台に目が行ってしまう。通常時が退屈そうなのが一番のネック。"
+  }
+}
+``````json
+{
+  "persona_id": "P042",
+  "evaluation": {
+    "interest_score": 4,
+    "spec_score": 5,
+    "visual_score": 4,
+    "intention": "あまり打ちたくない",
+    "positive_comment": "スペックは安定志向だね。大負けはしにくいかもしれない。",
+    "negative_comment": "でも、週末に打ちたい台ではないかな。継続率75%は今の時代だと物足りないし、何より演出がシンプルだと通常時に飽きてしまう。もっとドキドキハラハラしたい。"
+  }
+}
+``````json
+{
+  "persona_id": "P043",
+  "evaluation": {
+    "interest_score": 5,
+    "spec_score": 6,
+    "visual_score": 5,
+    "intention": "機会があれば打ちたい",
+    "positive_comment": "スペックのバランスは取れてると思う。RUSHにさえ入れば、そこそこ楽しめそう。",
+    "negative_comment": "だけど、スカッとしたいっていう動機にはちょっと合わないかな。もっと継続率が高くて、演出が派手な台の方が好み。これだとちょっと地味かも。"
+  }
+}
+``````json
+{
+  "persona_id": "P044",
+  "evaluation": {
+    "interest_score": 4,
+    "spec_score": 5,
+    "visual_score": 4,
+    "intention": "あまり打ちたくない",
+    "positive_comment": "安定感のあるスペックだとは思う。たまにはこういう台でのんびりするのもアリ…かな。",
+    "negative_comment": "でも、やっぱり物足りない。週末の楽しみにしてるんだから、もっと刺激的な台がいい。継続率75%じゃ、すぐにRUSHが終わってがっかりしそう。"
+  }
+}
+``````json
+{
+  "persona_id": "P045",
+  "evaluation": {
+    "interest_score": 3,
+    "spec_score": 4,
+    "visual_score": 3,
+    "intention": "あまり打ちたくない",
+    "positive_comment": "まあ、王道のスペックだよね。安定を求めるならこれ、みたいな。",
+    "negative_comment": "俺の予算ならもっとハイスペックな台を狙うかな。継続率75%じゃ物足りないし、演出もシンプルじゃ退屈。スカッとするには程遠い。"
+  }
+}``````json
+{
+  "persona_id": "P046",
+  "evaluation": {
+    "interest_score": 5,
+    "spec_score": 5,
+    "visual_score": 5,
+    "intention": "機会があれば打ちたい",
+    "positive_comment": "スペックは遊びやすそう。バランス重視の自分としては、悪くない選択肢かもしれない。",
+    "negative_comment": "でも、週末にスカッとしたいって考えると、もうちょっと刺激が欲しいところ。演出がシンプルすぎると、通常時に飽きてしまいそう。"
+  }
+}
+``````json
+{
+  "persona_id": "P047",
+  "evaluation": {
+    "interest_score": 4,
+    "spec_score": 4,
+    "visual_score": 3,
+    "intention": "あまり打ちたくない",
+    "positive_comment": "スペックが安定しているのは分かる。たまにはこういうのでまったり遊ぶのもいいのかな。",
+    "negative_comment": "でも、やっぱり物足りないかな。継続率75%だと、すぐに終わっちゃいそうだし、スカッとできない。もっと連チャンが続く台でドキドキしたい。"
+  }
+}
+``````json
+{
+  "persona_id": "P048",
+  "evaluation": {
+    "interest_score": 5,
+    "spec_score": 6,
+    "visual_score": 4,
+    "intention": "機会があれば打ちたい",
+    "positive_comment": "スペックのバランスは悪くない。RUSH突入率60%は現実的だし、新しいバイブ演出も気になる。",
+    "negative_comment": "ただ、スカッとしたい、という目的には少し合わないかも。もっと継続率が高いとか、出玉に夢がある台の方が魅力的。演出がシンプルだと通常時が暇になりそう。"
+  }
+}
+``````json
+{
+  "persona_id": "P049",
+  "evaluation": {
+    "interest_score": 3,
+    "spec_score": 4,
+    "visual_score": 3,
+    "intention": "あまり打ちたくない",
+    "positive_comment": "安定感のあるスペックだとは思う。安心して遊びたい人には向いてるんだろうね。",
+    "negative_comment": "私には合わないかな。週末はもっと派手な演出で、ガンガン連チャンする台でストレス発散したい。継続率75%はちょっと物足りない。"
+  }
+}
+``````json
+{
+  "persona_id": "P050",
+  "evaluation": {
+    "interest_score": 5,
+    "spec_score": 5,
+    "visual_score": 4,
+    "intention": "機会があれば打ちたい",
+    "positive_comment": "スペックは安定していて、遊びやすいと思う。ビッグバイブっていう新しい演出は、どんな感じかちょっと気になる。",
+    "negative_comment": "でも、週末にスカッとしたいっていう目的からすると、少し地味かな。演出もシンプルだと、だんだん飽きてきちゃうかもしれない。"
+  }
+}
+``````json
+{
+  "persona_id": "P051",
+  "evaluation": {
+    "interest_score": 2,
+    "spec_score": 2,
+    "visual_score": 2,
+    "intention": "あまり打ちたくない",
+    "positive_comment": "有名なシリーズみたいだね。誰でも知ってるっていうのはすごいかも。",
+    "negative_comment": "え、これ？全然映えないじゃん…。SNSでも見たことないし、なんか古そう。予算13000円じゃ1/320なんて絶対当たらないでしょ。もっとキラキラした新しい台が打ちたいな。"
+  }
+}
+``````json
+{
+  "persona_id": "P052",
+  "evaluation": {
+    "interest_score": 1,
+    "spec_score": 3,
+    "visual_score": 2,
+    "intention": "絶対に打たない",
+    "positive_comment": "うーん、良いところが見つからないかも…。誰でも楽しめるって書いてあるけど、本当かな？",
+    "negative_comment": "インフルエンサーが誰も紹介してないし、全然バズってないよね？演出もシンプルって、動画映えしなそう。もっとカワイイとか、カッコイイ台がいいな。"
+  }
+}
+``````json
+{
+  "persona_id": "P053",
+  "evaluation": {
+    "interest_score": 2,
+    "spec_score": 1,
+    "visual_score": 1,
+    "intention": "絶対に打たない",
+    "positive_comment": "国民的シリーズっていうのは、なんかすごいね。",
+    "negative_comment": "でも、全然流行ってなさそう。見た目も地味だし、写真撮っても映えないじゃん。予算1万円でこの確率は無理ゲーでしょ。友達に「大海打った」って言っても「何それ？」って言われそう。"
+  }
+}
+``````json
+{
+  "persona_id": "P054",
+  "evaluation": {
+    "interest_score": 2,
+    "spec_score": 3,
+    "visual_score": 2,
+    "intention": "あまり打ちたくない",
+    "positive_comment": "有名なシリーズなのは知ってる。安心感はあるのかもね。",
+    "negative_comment": "でも、SNSで全然見かけないし、今打つのはちょっと…。演出もシンプルそうだし、キラキラ感が足りない。どうせならインフルエンサーが打ってる話題の台がいいな。"
+  }
+}
+``````json
+{
+  "persona_id": "P055",
+  "evaluation": {
+    "interest_score": 2,
+    "spec_score": 3,
+    "visual_score": 2,
+    "intention": "あまり打ちたくない",
+    "positive_comment": "王道スペックっていうのは、分かりやすくていいのかも。",
+    "negative_comment": "これ、インスタに上げても「いいね」つかなそう…。演出も地味そうだし、私が打ちたいのはもっと派手でカワイイ台。バズってる台じゃないとテンション上がらないな。"
+  }
+}
+``````json
+{
+  "persona_id": "P056",
+  "evaluation": {
+    "interest_score": 1,
+    "spec_score": 1,
+    "visual_score": 2,
+    "intention": "絶対に打たない",
+    "positive_comment": "うーん、伝統があるのは分かった。",
+    "negative_comment": "でも、全然惹かれないな。SNSで誰も話題にしてないし、見た目も地味。予算11000円じゃ絶対当たらないし、時間の無駄かな。もっとイマドキの台が打ちたい。"
+  }
+}
+``````json
+{
+  "persona_id": "P057",
+  "evaluation": {
+    "interest_score": 2,
+    "spec_score": 3,
+    "visual_score": 2,
+    "intention": "あまり打ちたくない",
+    "positive_comment": "誰でも安心して楽しめるっていうのは、良いことなのかも。",
+    "negative_comment": "インフルエンサーが打ってるの見たことないし、多分流行ってないよね。演出もシンプルだと、写真撮っても映えないし…。もっと話題の台がいいな。"
+  }
+}
+``````json
+{
+  "persona_id": "P058",
+  "evaluation": {
+    "interest_score": 2,
+    "spec_score": 2,
+    "visual_score": 2,
+    "intention": "あまり打ちたくない",
+    "positive_comment": "昔からある有名な台なんだね。それはすごいかも。",
+    "negative_comment": "でも、今打つのは違うかなー。全然バズってないし、見た目もキラキラしてない。私の予算じゃ、この確率だと当たる前に終わっちゃう。もっと勝てそうな、流行りの台が打ちたい。"
+  }
+}
+``````json
+{
+  "persona_id": "P059",
+  "evaluation": {
+    "interest_score": 1,
+    "spec_score": 3,
+    "visual_score": 1,
+    "intention": "絶対に打たない",
+    "positive_comment": "伝統があるのは分かったけど、それだけかな。",
+    "negative_comment": "全然映えないし、SNSで誰も話題にしてない。こういう台じゃないんだよな、私が打ちたいのは。インフルエンサーが「これヤバい！」って言ってるような台がいい。"
+  }
+}
+``````json
+{
+  "persona_id": "P060",
+  "evaluation": {
+    "interest_score": 2,
+    "spec_score": 2,
+    "visual_score": 2,
+    "intention": "あまり打ちたくない",
+    "positive_comment": "誰でも知ってるシリーズっていうのは、すごいと思う。",
+    "negative_comment": "でも、SNSで見たことないし、多分バズってない。予算も少ないから、こんな重いスペックは無理だよ。もっとキラキラしてて、写真撮りたくなるような台がいいな。"
+  }
+}
+``````json
+{
+  "persona_id": "P061",
+  "evaluation": {
+    "interest_score": 2,
+    "spec_score": 2,
+    "visual_score": 2,
+    "intention": "あまり打ちたくない",
+    "positive_comment": "有名なシリーズっていうのは知ってる。安心感はあるのかも。",
+    "negative_comment": "でも、全然映えないし、インフルエンサーも打ってないよね？予算12000円じゃ、このスペックは厳しすぎる。もっと新しい、話題の台が打ちたい。"
+  }
+}
+``````json
+{
+  "persona_id": "P062",
+  "evaluation": {
+    "interest_score": 1,
+    "spec_score": 3,
+    "visual_score": 2,
+    "intention": "絶対に打たない",
+    "positive_comment": "王道スペックっていうのは、まあ、分かりやすいのかも。",
+    "negative_comment": "いや、これはないかな。SNSで誰も話題にしてないし、見た目も地味。僕が打ちたいのは、もっと派手で演出がカッコいい、バズってる台。これじゃない。"
+  }
+}
+``````json
+{
+  "persona_id": "P063",
+  "evaluation": {
+    "interest_score": 2,
+    "spec_score": 2,
+    "visual_score": 2,
+    "intention": "あまり打ちたくない",
+    "positive_comment": "誰でも安心して楽しめるっていうのは、良いコンセプトだと思う。",
+    "negative_comment": "でも、私が求めてるのは安心感より「映え」。SNSで全然見かけないし、演出もシンプルそう。予算15000円でこのスペックは厳しすぎるし、打つ理由がないかな。"
+  }
+}
+``````json
+{
+  "persona_id": "P064",
+  "evaluation": {
+    "interest_score": 2,
+    "spec_score": 3,
+    "visual_score": 2,
+    "intention": "あまり打ちたくない",
+    "positive_comment": "国民的シリーズっていうのはすごいね。昔から人気なのかな。",
+    "negative_comment": "でも、今の流行りじゃないよね。インフルエンサーも誰も打ってないし、全然映えない。もっと新しい、キラキラした台のほうが好きだな。"
+  }
+}
+``````json
+{
+  "persona_id": "P065",
+  "evaluation": {
+    "interest_score": 2,
+    "spec_score": 3,
+    "visual_score": 3,
+    "intention": "あまり打ちたくない",
+    "positive_comment": "伝統と革新の融合ってコンセプトは、デザイナーとしてちょっと気になるかも。",
+    "negative_comment": "でも、パチンコに求めるのはそういうのじゃなくて、SNSでバズってるかどうか。この台は全然見ないし、演出も地味そう。映えない台は打ちたくないな。"
+  }
+}
+``````json
+{
+  "persona_id": "P066",
+  "evaluation": {
+    "interest_score": 1,
+    "spec_score": 1,
+    "visual_score": 1,
+    "intention": "絶対に打たない",
+    "positive_comment": "うーん、伝統がある…ってこと？",
+    "negative_comment": "全然かわいくないし、SNSでも見たことない。予算11000円じゃ絶対無理でしょ、この確率。インフルエンサーが打ってる、もっとキラキラした台がいい！"
+  }
+}
+``````json
+{
+  "persona_id": "P067",
+  "evaluation": {
+    "interest_score": 2,
+    "spec_score": 1,
+    "visual_score": 2,
+    "intention": "絶対に打たない",
+    "positive_comment": "国民的シリーズなのは分かった。すごいね。",
+    "negative_comment": "でも、バズってない台は打ちたくないな。予算1万円でこのスペックは無理だし、演出も地味そう。写真撮っても全然映えないじゃん。"
+  }
+}
+``````json
+{
+  "persona_id": "P068",
+  "evaluation": {
+    "interest_score": 2,
+    "spec_score": 3,
+    "visual_score": 2,
+    "intention": "あまり打ちたくない",
+    "positive_comment": "王道のスペックで、誰でも楽しめるっていうのは良い点なのかな。",
+    "negative_comment": "でも、インフルエンサーが誰も紹介してないし、今打つのは違うかなって感じ。もっと派手で、SNSで自慢できるような台が打ちたい。"
+  }
+}
+``````json
+{
+  "persona_id": "P069",
+  "evaluation": {
+    "interest_score": 2,
+    "spec_score": 2,
+    "visual_score": 2,
+    "intention": "あまり打ちたくない",
+    "positive_comment": "有名なシリーズっていうのは知ってる。安定感はあるのかも。",
+    "negative_comment": "だけど、SNSで全然見ないし、流行ってる感じがしない。演出もシンプルそうだし、私が好きなキラキラした感じじゃない。予算的にも厳しいし、パスかな。"
+  }
+}
+``````json
+{
+  "persona_id": "P070",
+  "evaluation": {
+    "interest_score": 2,
+    "spec_score": 2,
+    "visual_score": 2,
+    "intention": "あまり打ちたくない",
+    "positive_comment": "国民的シリーズっていうのはすごいと思う。",
+    "negative_comment": "でも、インフルエンサーとかが打ってるの見たことない。全然バズってないし、演出もシンプルそう。もっとカッコよくて、友達に自慢できる台が打ちたいな。"
+  }
+}
+``````json
+{
+  "persona_id": "P071",
+  "evaluation": {
+    "interest_score": 1,
+    "spec_score": 1,
+    "visual_score": 2,
+    "intention": "絶対に打たない",
+    "positive_comment": "伝統があるのは分かったけど…。"
+    ,
+    "negative_comment": "全然かわいくないし、SNSで誰も話題にしてない。予算11000円じゃ1/320なんて絶対無理。インフルエンサーがおすすめしてる、もっと新しい台がいいな。"
+  }
+}
+``````json
+{
+  "persona_id": "P072",
+  "evaluation": {
+    "interest_score": 2,
+    "spec_score": 3,
+    "visual_score": 2,
+    "intention": "あまり打ちたくない",
+    "positive_comment": "誰でも知ってるシリーズっていうのは、すごいと思う。",
+    "negative_comment": "でも、SNSで全然バズってないよね？演出もシンプルみたいだし、写真撮っても地味そう。もっと話題になってる台の方が打ちたいな。"
+  }
+}
+``````json
+{
+  "persona_id": "P073",
+  "evaluation": {
+    "interest_score": 2,
+    "spec_score": 1,
+    "visual_score": 1,
+    "intention": "絶対に打たない",
+    "positive_comment": "有名なシリーズなんだね。それは知らなかった。",
+    "negative_comment": "でも、全然映えないし、SNSで見たことない。予算1万円でこのスペックは無理ゲーでしょ。インフルエンサーが打ってるような、もっと派手な台じゃないと嫌だ。"
+  }
+}
+``````json
+{
+  "persona_id": "P074",
+  "evaluation": {
+    "interest_score": 2,
+    "spec_score": 3,
+    "visual_score": 2,
+    "intention": "あまり打ちたくない",
+    "positive_comment": "王道スペックで安心して楽しめるっていうのは、良いところなのかも。",
+    "negative_comment": "でも、インフルエンサーが打ってるのを見たことないし、多分バズってない。もっと新しい、キラキラした台のほうが好き。これじゃない感がある。"
+  }
+}
+``````json
+{
+  "persona_id": "P075",
+  "evaluation": {
+    "interest_score": 3,
+    "spec_score": 3,
+    "visual_score": 3,
+    "intention": "あまり打ちたくない",
+    "positive_comment": "伝統的なデザインに新しい要素を入れるっていうのは、コンセプトとして面白いかも。",
+    "negative_comment": "でも、SNSでバズってない時点で、私の中ではナシかな。演出も写真映えしなさそうだし、友達に自慢できない。もっと話題の台を打ちたい。"
+  }
+}
+``````json
+{
+  "persona_id": "P076",
+  "evaluation": {
+    "interest_score": 9,
+    "spec_score": 8,
+    "visual_score": 8,
+    "intention": "ぜひ打ちたい",
+    "positive_comment": "待ってました、大海の新作！やっぱり海物語はこの安心できる王道スペックじゃないとな。伝統のシンプルな演出を継承しつつ、『ビッグバイブ』で新しい刺激を加えてきたか。どういう場面で来るのか、今から楽しみだ。",
+    "negative_comment": "まあ、最近のハイスペック機に慣れた若い子には物足りないかもしれないが、俺たちみたいなシリーズファンにはこれが一番。継続率もこれくらいが海のバランスだよな。"
+  }
+}
+``````json
+{
+  "persona_id": "P077",
+  "evaluation": {
+    "interest_score": 10,
+    "spec_score": 9,
+    "visual_score": 9,
+    "intention": "ぜひ打ちたい",
+    "positive_comment": "出た！大海の新台！この日を待ってた。やっぱり海はシンプルで分かりやすいのが一番。新しいビッグバイブっていうのが、どんな風に絡んでくるのかすごく楽しみ。スペックも安心の海スペックで、じっくり打てそう。",
+    "negative_comment": "強いて言うなら、もう少しだけRUSH突入率が高いと嬉しいけど、まあ、これが海の良いところでもあるからね。文句なしです。"
+  }
+}
+``````json
+{
+  "persona_id": "P078",
+  "evaluation": {
+    "interest_score": 9,
+    "spec_score": 8,
+    "visual_score": 8,
+    "intention": "ぜひ打ちたい",
+    "positive_comment": "大海の新作、待望だな。スペックを見る限り、いつもの安心できる海で嬉しいよ。伝統の演出はそのままに、ビッグバイブという新しい要素。どう進化しているのか、自分の目で確かめたい。",
+    "negative_comment": "最近の台に比べると出玉の瞬発力は劣るのかもしれないが、海にはそれを求めちゃいない。じっくりと魚群を待つのが楽しいんだから。"
+  }
+}
+``````json
+{
+  "persona_id": "P079",
+  "evaluation": {
+    "interest_score": 8,
+    "spec_score": 7,
+    "visual_score": 8,
+    "intention": "ぜひ打ちたい",
+    "positive_comment": "ほう、大海の5か。長年打ち続けてるシリーズの新作は、やっぱり気になるな。スペックも昔ながらのミドルタイプで、好感が持てる。新しい演出が、いつもの海にどう溶け込んでいるか見ものだな。",
+    "negative_comment": "継続率75%は、最近の台と比べると少し低く感じるかもしれないな。まあ、それでも打つんだけどね。それがシリーズファンというものだ。"
+  }
+}
+``````json
+{
+  "persona_id": "P080",
+  "evaluation": {
+    "interest_score": 9,
+    "spec_score": 8,
+    "visual_score": 9,
+    "intention": "ぜひ打ちたい",
+    "positive_comment": "大海の新作、待っていたよ。このスペック、この演出、これぞ海物語という安心感がある。ビッグバイブがどの程度、伝統の演出と絡んでくるのか、非常に興味深い。早く打ちたいね。",
+    "negative_comment": "不満なんて特にないな。これが海物語なんだから。この良さが分からない人は、他の派手な台でも打ってればいいのさ。"
+  }
+}
+``````json
+{
+  "persona_id": "P081",
+  "evaluation": {
+    "interest_score": 9,
+    "spec_score": 8,
+    "visual_score": 8,
+    "intention": "ぜひ打ちたい",
+    "positive_comment": "大海の新作と聞いては、打たないわけにはいかないな。スペックも王道で、これまでのファンを裏切らない作りになっていそうで安心した。ビッグバイブという新しい試みも、シリーズの進化を感じられて良い。",
+    "negative_comment": "RUSHの継続率が75%か。もう少し欲しかった気もするが、まあ、これが海のバランスなのだろう。打つのが楽しみだ。"
+  }
+}
+``````json
+{
+  "persona_id": "P082",
+  "evaluation": {
+    "interest_score": 8,
+    "spec_score": 8,
+    "visual_score": 7,
+    "intention": "ぜひ打ちたい",
+    "positive_comment": "大海の5作目か。長い付き合いになるな。スペックはまさに王道。安心して打てるのが海のいいところだ。ビッグバイブがどういう役割を果たすのか、そこが一番の注目点だな。",
+    "negative_comment": "最近はもっと複雑なスペックの台が多いが、海はこれでいい。シンプルイズベスト。文句を言うつもりはないよ。"
+  }
+}
+``````json
+{
+  "persona_id": "P083",
+  "evaluation": {
+    "interest_score": 9,
+    "spec_score": 9,
+    "visual_score": 8,
+    "intention": "ぜひ打ちたい",
+    "positive_comment": "待ってました！大海の新作。スペックも期待通りの王道ミドルで嬉しいね。シンプルな演出の中に、新しいビッグバイブがどう絡んでくるのか、早く体験したい。",
+    "negative_comment": "特に不満はないかな。これが海の良さだから。このシンプルさが、長く愛される理由なんだと思う。"
+  }
+}
+``````json
+{
+  "persona_id": "P084",
+  "evaluation": {
+    "interest_score": 9,
+    "spec_score": 8,
+    "visual_score": 9,
+    "intention": "ぜひ打ちたい",
+    "positive_comment": "大海の新作か、これは打たねばなるまい。スペックも伝統のミドルタイプ、これだよこれ。シンプルな演出は継承しつつ、新しいバイブ機能でマンネリを防ぐ。開発陣の意図が感じられて良いね。",
+    "negative_comment": "まあ、継続率がもう少し高ければ…なんて贅沢は言うまい。この安定感こそが大海物語の魅力だからな。"
+  }
+}
+``````json
+{
+  "persona_id": "P085",
+  "evaluation": {
+    "interest_score": 10,
+    "spec_score": 9,
+    "visual_score": 9,
+    "intention": "ぜひ打ちたい",
+    "positive_comment": "大海の5、待ってたぞ！スペックもこれぞ王道で、安心して打てるのが最高だ。伝統の演出はそのままに、新しいビッグバイブが加わったのか。どういう当たり方をするのか、今から楽しみで仕方ない。",
+    "negative_comment": "不満？あるわけない。これが完成されたシリーズの形だよ。早くホールで会いたいもんだ。"
+  }
+}
+``````json
+{
+  "persona_id": "P086",
+  "evaluation": {
+    "interest_score": 9,
+    "spec_score": 8,
+    "visual_score": 8,
+    "intention": "ぜひ打ちたい",
+    "positive_comment": "大海の新作、ついに来たか。このスペック、この雰囲気、まさに俺たちが待っていた海だ。ビッグバイブっていう新しい試みも、シリーズの進化を感じさせてくれて期待大だな。",
+    "negative_comment": "継続率75%は最近の台と比べると見劣りするかもしれないが、海の楽しさはそこだけじゃないからな。全く問題ない。"
+  }
+}
+``````json
+{
+  "persona_id": "P087",
+  "evaluation": {
+    "interest_score": 8,
+    "spec_score": 7,
+    "visual_score": 8,
+    "intention": "ぜひ打ちたい",
+    "positive_comment": "大海の5作目か。長い付き合いになるな。スペックも王道のミドルで安心した。伝統は守りつつ、ビッグバイブで新しい風を吹かせようという意気込みは評価したい。",
+    "negative_comment": "欲を言えば、もう少しRUSHの継続性能が高いと嬉しいが、これもまた海の味。打つのが楽しみだ。"
+  }
+}
+``````json
+{
+  "persona_id": "P088",
+  "evaluation": {
+    "interest_score": 9,
+    "spec_score": 8,
+    "visual_score": 8,
+    "intention": "ぜひ打ちたい",
+    "positive_comment": "大海の新作、心待ちにしていた。スペックはいつもの海で、これ以上ない安心感だ。伝統の演出に新しいバイブ機能がどう融合しているのか、早く自分の手で確かめてみたい。",
+    "negative_comment": "不満点は特に見当たらないな。この王道スペックこそが、長年ファンに愛されてきた証拠だからね。"
+  }
+}
+``````json
+{
+  "persona_id": "P089",
+  "evaluation": {
+    "interest_score": 8,
+    "spec_score": 8,
+    "visual_score": 7,
+    "intention": "ぜひ打ちたい",
+    "positive_comment": "大海の5か。これは打たないとな。スペックも安定のミドルで、じっくり遊べそうだ。ビッグバイブが、あの静かな海にどんな衝撃を与えるのか楽しみだ。",
+    "negative_comment": "最近の台のような派手さはないが、それがいい。海のファンはそれを求めている。文句なしだ。"
+  }
+}
+``````json
+{
+  "persona_id": "P090",
+  "evaluation": {
+    "interest_score": 9,
+    "spec_score": 8,
+    "visual_score": 8,
+    "intention": "ぜひ打ちたい",
+    "positive_comment": "大海の新作、待ってました！このスペック、これぞ王道って感じで最高だね。シンプルな演出は残しつつ、ビッグバイブで新しい楽しみ方を加えてきたか。早く打ちたいな。",
+    "negative_comment": "継続率がもうちょっとだけ…って思う気持ちもあるけど、まあ、これが海の良さでもあるからね。文句なし！"
+  }
+}
+``````json
+{
+  "persona_id": "P091",
+  "evaluation": {
+    "interest_score": 8,
+    "spec_score": 7,
+    "visual_score": 8,
+    "intention": "ぜひ打ちたい",
+    "positive_comment": "大海の新作、やはり気になるな。スペックも伝統的なミドルタイプで安心した。ビッグバイブという新しい刺激が、いつもの海の演出にどう加わるのか、非常に興味深い。",
+    "negative_comment": "最近の台と比べると、一撃の夢は見にくいかもしれない。だが、海に求めるのはそこじゃない。じっくり楽しませてもらうよ。"
+  }
+}
+``````json
+{
+  "persona_id": "P092",
+  "evaluation": {
+    "interest_score": 9,
+    "spec_score": 8,
+    "visual_score": 8,
+    "intention": "ぜひ打ちたい",
+    "positive_comment": "大海の5、待っていたぞ。スペックもファンが納得する王道の作りで好感が持てる。伝統と革新の融合、ビッグバイブがどんな体験をさせてくれるのか、今から楽しみだ。",
+    "negative_comment": "特に不満はない。これが海の完成形だろう。このシンプルさ、安定感が良いんだ。"
+  }
+}
+``````json
+{
+  "persona_id": "P093",
+  "evaluation": {
+    "interest_score": 9,
+    "spec_score": 9,
+    "visual_score": 8,
+    "intention": "ぜひ打ちたい",
+    "positive_comment": "大海の新作キタ！やっぱり海はこのスペックじゃないとね。安心して楽しめる。ビッグバイブがどんな感じで来るのか、新しい当たりパターンに期待しちゃうな。",
+    "negative_comment": "欲を言えば、継続率があと5%高ければ最高だったけど、まあ、これが海の伝統だから。文句なしに打ちます。"
+  }
+}
+``````json
+{
+  "persona_id": "P094",
+  "evaluation": {
+    "interest_score": 9,
+    "spec_score": 8,
+    "visual_score": 8,
+    "intention": "ぜひ打ちたい",
+    "positive_comment": "大海の新作、待っていたよ。スペックもいつもの海で安心した。伝統の魚群リーチに、新しいビッグバイブがどう絡んでくるのか…考えるだけでワクワクするな。",
+    "negative_comment": "最近の派手な台が好きな人には理解されないかもしれないが、この奥深さこそが海の魅力。不満なんてないさ。"
+  }
+}
+``````json
+{
+  "persona_id": "P095",
+  "evaluation": {
+    "interest_score": 8,
+    "spec_score": 7,
+    "visual_score": 8,
+    "intention": "ぜひ打ちたい",
+    "positive_comment": "あら、大海の5が出るのね。長年打ってるシリーズだから、これは打たないと。スペックも昔ながらで安心ね。新しい演出が、いつもの海をどう変えるのか楽しみだわ。",
+    "negative_comment": "最近の台に比べると、連チャンはあまり期待できないかもしれないわね。でも、それが海の良さでもあるから、文句はないわよ。"
+  }
+}
+``````json
+{
+  "persona_id": "P096",
+  "evaluation": {
+    "interest_score": 9,
+    "spec_score": 8,
+    "visual_score": 8,
+    "intention": "ぜひ打ちたい",
+    "positive_comment": "大海の新作か、これは打たねば。スペックも期待通りの王道ミドルで、じっくり楽しめそうだ。シンプルな演出にビッグバイブが加わることで、どんな化学反応が起きるのか興味深い。",
+    "negative_comment": "継続率75%は、もう少し欲しかったという声も分かるが、俺はこれが海のベストバランスだと思う。"
+  }
+}
+``````json
+{
+  "persona_id": "P097",
+  "evaluation": {
+    "interest_score": 10,
+    "spec_score": 9,
+    "visual_score": 9,
+    "intention": "ぜひ打ちたい",
+    "positive_comment": "待望の大海新作！これだよ、俺が求めていたのは。スペックも王道で完璧。伝統の演出を大事にしながら、ビッグバイブで新しい楽しみを提示してくれる。最高じゃないか。",
+    "negative_comment": "不満なんて一切ない。これが完成形。早くホールで打ちたいね。"
+  }
+}
+``````json
+{
+  "persona_id": "P098",
+  "evaluation": {
+    "interest_score": 9,
+    "spec_score": 8,
+    "visual_score": 8,
+    "intention": "ぜひ打ちたい",
+    "positive_comment": "大海の5か、待っていたぞ。スペックも安心安定のミドルで、これならじっくり勝負できる。伝統のリーチに、新しいバイブがどう絡むのか、そこが一番の楽しみだな。",
+    "negative_comment": "最近の爆裂機に比べれば地味かもしれんが、それがいい。海のファンは、この安定感を愛しているんだ。"
+  }
+}
+``````json
+{
+  "persona_id": "P099",
+  "evaluation": {
+    "interest_score": 9,
+    "spec_score": 8,
+    "visual_score": 8,
+    "intention": "ぜひ打ちたい",
+    "positive_comment": "大海の新作、待ってたよ。スペックも王道で、これぞ海って感じで安心する。ビッグバイブっていう新しい試みが、いつもの演出にどんなスパイスを加えるのか楽しみだ。",
+    "negative_comment": "継続率がもう少し高くても…なんて思うけど、まあ、それが海らしさでもある。打つのが待ち遠しいね。"
+  }
+}
+``````json
+{
+  "persona_id": "P100",
+  "evaluation": {
+    "interest_score": 8,
+    "spec_score": 8,
+    "visual_score": 9,
+    "intention": "ぜひ打ちたい",
+    "positive_comment": "ほう、大海の5か。長年このシリーズを見続けてきたが、やはり新作は心が躍るな。スペックも王道で、ファンを裏切らない姿勢に好感が持てる。伝統的なデザインに新しい振動の演出、どう融合させたのか見ものだ。",
+    "negative_comment": "最近の台に比べれば、出玉の波は穏やかだろう。だが、それがいい。それが海の良さなのだから、文句などあろうはずもない。"
+  }
+}
